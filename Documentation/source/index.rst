@@ -27,8 +27,9 @@ dashboard, with support for 26 languages and multiple Bible translations. The wi
 
 We gratefully acknowledge Tim from dailyverses.net for generously providing the necessary data free of charge.
 
-Features
---------
+----
+
+**Features**
 
 - **Daily or random Bible verse** from `dailyverses.net`_
 - **26 supported languages**
@@ -41,8 +42,9 @@ Features
 
 .. _dailyverses.net: https://dailyverses.net
 
-Dashboard Widget
-----------------
+----
+
+**Dashboard Widget**
 
 The widget displays:
 
@@ -53,8 +55,9 @@ The widget displays:
 The widget updates automatically every day.  
 In daily mode, the text is cached for one day.
 
-Supported Languages
--------------------
+----
+
+**Supported Languages**
 
 The app supports 26 languages, including English, Dutch, German, Danish, and more.  
 Translations are provided directly by dailyverses.net.
